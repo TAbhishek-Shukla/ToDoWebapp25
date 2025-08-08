@@ -1,0 +1,53 @@
+html {
+  font-size: 62.5%; 
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 1.6rem;
+}
+
+.task-text {
+  flex-grow: 1;
+  font-size: 1.6rem;
+  padding-right: 1rem;
+  color: #333;
+  word-break: break-word;
+}
+
+.edit-input {
+  flex-grow: 1;
+  font-size: 1.6rem;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #bbb;
+  border-radius: 0.4rem;
+}
+
+.edit-btn,
+.delete-btn,
+.save-btn {
+  background: none;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1.4rem;
+  color: #555;
+  transition: color 0.2s ease;
+}
+
+.edit-btn:hover {
+  color: #f59e0b;
+}
+
+.delete-btn:hover {
+  color: #dc2626;
+}
+
+.save-btn:hover {
+  color: #16a34a;
+}
